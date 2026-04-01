@@ -1,0 +1,10 @@
+export const products = [
+  { id: 1, name: "KYB Front Shock Absorbers", price: 2400, category: "Suspension", description: "Original Japanese shocks for superior stability and comfort.", brand: "KYB", img: "https://images.unsplash.com/photo-1635773054018-22c3880536d3?w=500" },
+  { id: 2, name: "Bosch Full Filter Set", price: 650, category: "Service", description: "High-quality German oil, air, and cabin filters.", brand: "Bosch", img: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=500" },
+  { id: 3, name: "Brembo Ceramic Brake Pads", price: 1500, category: "Brakes", description: "High-performance racing pads with extreme heat resistance.", brand: "Brembo", img: "https://images.unsplash.com/photo-1541443131876-44b03de101c5?w=500" },
+  { id: 4, name: "Chloride Gold Battery", price: 3200, category: "Electrical", description: "70Ah dry battery with 1-year full warranty.", brand: "Chloride", img: "https://images.unsplash.com/photo-1619641782842-83f2446c562b?w=500" },
+  { id: 5, name: "NGK Laser Iridium Spark Plugs", price: 1200, category: "Engine", description: "Longer lifespan and better fuel efficiency.", brand: "NGK", img: "https://images.unsplash.com/photo-1620050110300-8547d25e0c8b?w=500" },
+  { id: 6, name: "Monroe Gas Shocks", price: 2100, category: "Suspension", description: "American-made shocks for the smoothest ride.", brand: "Monroe", img: "https://images.unsplash.com/photo-1493238555826-397357fa0299?w=500" },
+  { id: 7, name: "LUK Clutch Kit", price: 4500, category: "Transmission", description: "Full German kit (Disc & Pressure plate) for smooth shifting.", brand: "LUK", img: "https://images.unsplash.com/photo-1619641782842-83f2446c562b?w=500" },
+  { id: 8, name: "Gates Timing Belt Kit", price: 950, category: "Engine", description: "High-durability timing belt and tensioner.", brand: "Gates", img: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=500" },
+];
